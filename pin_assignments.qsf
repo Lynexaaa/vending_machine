@@ -1,0 +1,19 @@
+# ============================================================
+# Pin Assignments for Vending Machine FSM
+# Board: Cyclone II FPGA Starter Board (EP2C20)
+# Import in Quartus: Assignments > Import Assignments
+# ============================================================
+
+set_location_assignment PIN_L1  -to CLOCK_50
+set_location_assignment PIN_R22 -to KEY0
+set_location_assignment PIN_R21 -to KEY1
+set_location_assignment PIN_T22 -to KEY2
+set_location_assignment PIN_U22 -to LEDG0
+set_location_assignment PIN_R20 -to LEDR0
+set_location_assignment PIN_J2  -to HEX0[0]
+set_location_assignment PIN_J1  -to HEX0[1]
+set_location_assignment PIN_H2  -to HEX0[2]
+set_location_assignment PIN_H1  -to HEX0[3]
+set_location_assignment PIN_F2  -to HEX0[4]
+set_location_assignment PIN_F1  -to HEX0[5]
+set_location_assignment PIN_E2  -to HEX0[6]
