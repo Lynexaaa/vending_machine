@@ -1,0 +1,8 @@
+
+State Machine - |vending_machine|current_state
+Name current_state.ERROR_STATE current_state.DISPENSE current_state.TWO_DT current_state.ONE_DT current_state.IDLE 
+current_state.IDLE 0 0 0 0 0 
+current_state.ONE_DT 0 0 0 1 1 
+current_state.TWO_DT 0 0 1 0 1 
+current_state.DISPENSE 0 1 0 0 1 
+current_state.ERROR_STATE 1 0 0 0 1 

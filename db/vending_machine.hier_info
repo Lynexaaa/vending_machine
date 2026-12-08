@@ -1,0 +1,42 @@
+|vending_machine
+CLOCK_50 => clk_div[0].CLK
+CLOCK_50 => clk_div[1].CLK
+CLOCK_50 => clk_div[2].CLK
+CLOCK_50 => clk_div[3].CLK
+CLOCK_50 => clk_div[4].CLK
+CLOCK_50 => clk_div[5].CLK
+CLOCK_50 => clk_div[6].CLK
+CLOCK_50 => clk_div[7].CLK
+CLOCK_50 => clk_div[8].CLK
+CLOCK_50 => clk_div[9].CLK
+CLOCK_50 => clk_div[10].CLK
+CLOCK_50 => clk_div[11].CLK
+CLOCK_50 => clk_div[12].CLK
+CLOCK_50 => clk_div[13].CLK
+CLOCK_50 => clk_div[14].CLK
+CLOCK_50 => clk_div[15].CLK
+CLOCK_50 => clk_div[16].CLK
+CLOCK_50 => clk_div[17].CLK
+CLOCK_50 => clk_div[18].CLK
+CLOCK_50 => clk_div[19].CLK
+CLOCK_50 => clk_div[20].CLK
+CLOCK_50 => clk_div[21].CLK
+CLOCK_50 => clk_div[22].CLK
+KEY0 => sel_prev.ACLR
+KEY0 => coin_prev.ACLR
+KEY0 => current_state~3.DATAIN
+KEY1 => coin_pulse.IN1
+KEY1 => coin_prev.DATAIN
+KEY2 => sel_pulse.IN1
+KEY2 => sel_prev.DATAIN
+LEDG0 <= Selector6.DB_MAX_OUTPUT_PORT_TYPE
+LEDR0 <= Selector5.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[0] <= coin_count[0].DB_MAX_OUTPUT_PORT_TYPE
+HEX0[1] <= <GND>
+HEX0[2] <= coin_count[1].DB_MAX_OUTPUT_PORT_TYPE
+HEX0[3] <= coin_count[0].DB_MAX_OUTPUT_PORT_TYPE
+HEX0[4] <= coin_count[0].DB_MAX_OUTPUT_PORT_TYPE
+HEX0[5] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+HEX0[6] <= coin_count[1].DB_MAX_OUTPUT_PORT_TYPE
+
+
